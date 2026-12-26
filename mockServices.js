@@ -1,0 +1,50 @@
+export const SERVICE_CATEGORIES = [
+  'All',
+  'Electrician',
+  'Plumber',
+  'Cleaning',
+  'Appliance Repair',
+];
+
+export const MOCK_SERVICES = [
+  {
+    id: 1,
+    title: 'Ceiling Fan & Switchboard Repair',
+    category: 'Electrician',
+    providerName: 'Ramesh Electricals',
+    area: 'Madhapur',
+    price: 399,
+    rating: 4.8,
+    slots: ['10:00 AM', '01:00 PM', '04:30 PM'],
+  },
+  {
+    id: 2,
+    title: 'Leak Fixing & Tap Replacement',
+    category: 'Plumber',
+    providerName: 'Suresh Plumbing Works',
+    area: 'Gachibowli',
+    price: 349,
+    rating: 4.6,
+    slots: ['09:30 AM', '12:00 PM', '03:00 PM'],
+  },
+  {
+    id: 3,
+    title: 'Full 2BHK Deep Cleaning',
+    category: 'Cleaning',
+    providerName: 'Sparkle Home Services',
+    area: 'Kondapur',
+    price: 2499,
+    rating: 4.9,
+    slots: ['08:00 AM', '11:00 AM'],
+  },
+  {
+    id: 4,
+    title: 'AC Gas Refill & General Service',
+    category: 'Appliance Repair',
+    providerName: 'CoolCare Technicians',
+    area: 'Kukatpally',
+    price: 699,
+    rating: 4.7,
+    slots: ['10:30 AM', '02:00 PM', '05:00 PM'],
+  },
+];
